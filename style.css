@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    max-width: 800px;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* min-height: 100vh; */
+}
+
+h1 {
+    font-size: 25px;
+}
+/* -----admin_page---------------- */
+
+.statement {
+    padding: 20px;
+    background-color: aquamarine;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    width: 100%;
+}
+
+.statement p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.p2 {
+    margin-top: 10px;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    padding: 5px;
+    background-color: black;
+    border-radius: 20px;
+    color: aquamarine;
+}
+
+.status {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.desc {
+    padding: 10px;
+    border-radius: 20px;
+    background-color: azure;
+}
+
+.pad {
+    padding: 0;
+}
+
+/* --------autorise----------- */
+
+.enter-rel {
+    position: relative;
+    height: 100vh;
+
+}
+
+.enter-abs {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: aquamarine;
+    border-radius: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    width: 250px;
+}
+
+
+input[type="submit"]{
+    text-decoration: none;
+    padding: 5px;
+    padding-inline: 20px;
+    background-color: black;
+    border-radius: 20px;
+    color: aquamarine;
+    border: none;
+
+}
+
+form {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.p1 {
+    margin-bottom: 10px;
+}
+
+.reg_error {
+    margin-top: -25px;
+    font-size: 14px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.reg_err {
+    margin-top: -15px;
+    font-size: 14px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.password_error {
+    margin-top: -30px;
+    font-size: 14px;
+    color: red;
+    margin-bottom: 20px;
+}
+
+/* -------------------заявление */
+
+textarea {
+    border-radius: 20px;
+    border: none;
+    width: 100%; 
+    height: 150px;
+    max-width: 600px;
+    max-height: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.greeteng {
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+
+
+@media screen and (max-width: 500px) {
+    textarea {
+        width: 100%;
+    }
+
+    .statement {
+        width: 100%;
+    }
+
+    .desc {
+        width: 100%;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    a {
+        font-size: 14px;
+    }
+
+    .status {
+        gap: 15px;
+    }
+
+    .head {
+        gap: 20px;
+    }
+}
